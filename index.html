@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AE07 Smart Shelf Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>📦 Smart Warehouse Dashboard</h1>
+
+<div class="container">
+
+    <!-- ================= Shelf AI ================= -->
+
+    <div class="card">
+        <h2>🤖 AI Shelf Analysis</h2>
+
+        <input type="file" id="imageInput">
+        <button onclick="upload()">Analyze Shelf</button>
+
+        <div id="result" class="result"></div>
+    </div>
+
+    <!-- ================= RFID Inventory ================= -->
+
+    <div class="card">
+        <h2>📡 RFID Inventory Control</h2>
+
+        <input id="pid" placeholder="Product ID">
+        <input id="name" placeholder="Product Name">
+        <input id="qty" type="number" placeholder="Quantity">
+
+        <div class="btn-row">
+            <button onclick="addStock()">Add Stock</button>
+            <button onclick="sellStock()">Sell Stock</button>
+            <button onclick="viewInventory()">View Inventory</button>
+        </div>
+
+        <div id="inventory" class="inventory"></div>
+    </div>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
